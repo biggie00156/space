@@ -1,8 +1,9 @@
 
 import { useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import creaturesData from "./data/data/creatures.json";
-import CreatureCard from "./components/CreatureCard";
+import CreatureCard from "./components/creatureCard";
 
 import "./App.css";
 
@@ -104,6 +105,7 @@ function App() {
         </p>
       </footer>
 
+      <SpeedInsights />
     </div>
   );
 }
