@@ -1,0 +1,24 @@
+
+[
+  {
+    "id": 1,
+    "name": "Nebula Weaver",
+    "habitat": "Gas Giants",
+    "threatLevel": "Low",
+    "isEndangered": true
+  },
+  {
+    "id": 2,
+    "name": "Void Stalker",
+    "habitat": "Deep Space",
+    "threatLevel": "Extreme",
+    "isEndangered": false
+  },
+  {
+    "id": 3,
+    "name": "Crystal Basilisk",
+    "habitat": "Silicon Planets",
+    "threatLevel": "High",
+    "isEndangered": false
+  }
+]
